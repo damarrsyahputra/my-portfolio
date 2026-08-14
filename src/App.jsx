@@ -17,6 +17,7 @@ function App() {
       <div ref={pageRef}>
         <Hero />
         <About downloadRef={pageRef} />
+        <Experience />
         <Expertise />
         <Projects />
         <CTA />
