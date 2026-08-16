@@ -7,11 +7,11 @@ export const projects = [
     link: "https://coffee-shop-sales-dashboard-damar.streamlit.app/",
   },
   {
-    title: "Deteksi Jalan Berlubang",
-    category: "Computer Vision • Streamlit",
-    image: "/images/projects/pothole-detection/thumbnail.png",
-    status: "coming-soon",
-    link: null,
+    title: "Monitor Harga Bahan Pokok",
+    category: "ETL • Vercel",
+    image: "monitor_harga_pangan.png",
+    status: "done",
+    link: "https://monitor-harga-bahan-pokok.vercel.app/",
   },
   {
     title: "Analisis Data Penjualan",
